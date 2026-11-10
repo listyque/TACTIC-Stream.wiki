@@ -52,7 +52,7 @@ Maya и исполнение applet остаются исключёнными.
 
 | Wiki, MD3 dark, одинаковый текст и ячейка 360x58 | Handler | Stream |
 | --- | --- | --- |
-| Экранированная разметка и две строки | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/vfx-wiki-native.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/vfx-wiki-stream.png) |
+| Экранированная разметка и две строки | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/vfx-wiki-native.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/vfx-wiki-stream.png) |
 
 ## Группировка и смена родителя
 
@@ -87,10 +87,10 @@ retired-цели, циклы и другой проект отклоняются
 теме и размере. Растеризация шрифта QML и браузера может отличаться; эти примеры
 не подтверждают все исторические опции групп.
 
-![Выбор родителя в Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-parent-native-ru.png)
-![Выбор родителя в Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-parent-stream-ru.png)
-![Группа в Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-parent-group-native-ru.png)
-![Группа в Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-parent-group-stream-ru.png)
+![Выбор родителя в Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-parent-native-ru.png)
+![Выбор родителя в Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-parent-stream-ru.png)
+![Группа в Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-parent-group-native-ru.png)
+![Группа в Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-parent-group-stream-ru.png)
 
 B07 ещё не завершён. Каталог содержит 72 серверных класса и 174 имени. Здесь описаны добавленные адаптеры значений; поддержка всех исторических опций не заявляется. Неподдерживаемые опции остаются явными ошибками. Сохраните существующий вид и заменяйте только нужный элемент.
 
@@ -122,7 +122,7 @@ B07 ещё не завершён. Каталог содержит 72 серве�
 
 | Зависимости, MD3, тёмная тема | Handler | Stream |
 | --- | --- | --- |
-| Раскрытое дерево | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-dependencies-native-ru.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-dependencies-stream-ru.png) |
+| Раскрытое дерево | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-dependencies-native-ru.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-dependencies-stream-ru.png) |
 
 ## Вложения снапшота
 
@@ -142,7 +142,7 @@ Ctrl+V прикрепляет изображение; обычный текст 
 
 | Tactic Handler | TACTIC Stream |
 | --- | --- |
-| ![Вложения снапшота ТХ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-append-native-ru.png) | ![Вложения снапшота ТС](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-append-stream-ru.png) |
+| ![Вложения снапшота ТХ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-append-native-ru.png) | ![Вложения снапшота ТС](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-append-stream-ru.png) |
 
 ## Получение файлов снапшота
 
@@ -164,7 +164,7 @@ Ctrl+V прикрепляет изображение; обычный текст 
 
 | Tactic Handler | TACTIC Stream |
 | --- | --- |
-| ![Получение файлов ТХ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-checkout-native-ru.png) | ![Получение файлов ТС](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-checkout-stream-ru.png) |
+| ![Получение файлов ТХ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-checkout-native-ru.png) | ![Получение файлов ТС](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-checkout-stream-ru.png) |
 
 ## L02: legacy-ячейки с готовыми панелями
 
@@ -220,10 +220,10 @@ choices и CGI filter state не перенесены; современный Di
 
 | Ячейка | Tactic Handler | TACTIC Stream |
 | --- | --- | --- |
-| `DiscussionWdg` | ![DiscussionWdg native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_notes-native-ru.png) | ![DiscussionWdg stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_notes-stream-ru.png) |
-| `SObjectTaskTableElement` | ![SObjectTaskTableElement native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_tasks-native-ru.png) | ![SObjectTaskTableElement stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_tasks-stream-ru.png) |
-| `TaskParentSpacingTableElement` | ![TaskParentSpacingTableElement native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_context-native-ru.png) | ![TaskParentSpacingTableElement stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_context-stream-ru.png) |
-| `MessageTableElementWdg` | ![MessageTableElementWdg native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-l02-message_progress-native-ru.png) | ![MessageTableElementWdg stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-l02-message_progress-stream-ru.png) |
+| `DiscussionWdg` | ![DiscussionWdg native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_notes-native-ru.png) | ![DiscussionWdg stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_notes-stream-ru.png) |
+| `SObjectTaskTableElement` | ![SObjectTaskTableElement native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_tasks-native-ru.png) | ![SObjectTaskTableElement stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_tasks-stream-ru.png) |
+| `TaskParentSpacingTableElement` | ![TaskParentSpacingTableElement native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_context-native-ru.png) | ![TaskParentSpacingTableElement stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-l02-legacy_context-stream-ru.png) |
+| `MessageTableElementWdg` | ![MessageTableElementWdg native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-l02-message_progress-native-ru.png) | ![MessageTableElementWdg stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-l02-message_progress-stream-ru.png) |
 
 ## Блокировка снапшота
 
@@ -391,13 +391,13 @@ choices и CGI filter state не перенесены; современный Di
 
 ## Актуальные парные примеры
 
-![table](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-table-ru.png)
+![table](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-table-ru.png)
 
-![fields](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-fields-ru.png)
+![fields](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-fields-ru.png)
 
-![summary](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-summary-ru.png)
+![summary](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-summary-ru.png)
 
-![groups](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-groups-ru.png)
+![groups](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-groups-ru.png)
 
 ## Этап 1: служебные ячейки, действия и процессы задач
 
@@ -543,11 +543,11 @@ bottom reports остаются открытыми в L01/L04/L07b/L11.
 
 | Cell | Tactic Handler | TACTIC Stream |
 | --- | --- | --- |
-| `tags` | ![tags native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage1-tags-native-ru.png) | ![tags stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage1-tags-stream-ru.png) |
-| `service_actions` | ![service_actions native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage1-service_actions-native-ru.png) | ![service_actions stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage1-service_actions-stream-ru.png) |
-| `parallel_status` | ![parallel_status native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage1-parallel_status-native-ru.png) | ![parallel_status stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage1-parallel_status-stream-ru.png) |
-| `drop_links` | ![drop_links native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage1-drop_links-native-ru.png) | ![drop_links stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage1-drop_links-stream-ru.png) |
-| `custom_layout` | ![custom_layout native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage1-custom_layout-native-ru.png) | ![custom_layout stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage1-custom_layout-stream-ru.png) |
+| `tags` | ![tags native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage1-tags-native-ru.png) | ![tags stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage1-tags-stream-ru.png) |
+| `service_actions` | ![service_actions native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage1-service_actions-native-ru.png) | ![service_actions stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage1-service_actions-stream-ru.png) |
+| `parallel_status` | ![parallel_status native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage1-parallel_status-native-ru.png) | ![parallel_status stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage1-parallel_status-stream-ru.png) |
+| `drop_links` | ![drop_links native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage1-drop_links-native-ru.png) | ![drop_links stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage1-drop_links-stream-ru.png) |
+| `custom_layout` | ![custom_layout native](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage1-custom_layout-native-ru.png) | ![custom_layout stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage1-custom_layout-stream-ru.png) |
 
 
 ## Объединённый этап 2: вложенные таблицы и временные ячейки
@@ -591,9 +591,9 @@ inline/cascade-записей Gantt, всех операций timecard, ито�
 
 | Поверхность | ТХ | ТС |
 | --- | --- | --- |
-| `nested` | ![Handler nested](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage2-nested-th-ru.png) | ![Stream nested](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage2-nested-ts-ru.png) |
-| `schedule` | ![Handler schedule](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage2-schedule-th-ru.png) | ![Stream schedule](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage2-schedule-ts-ru.png) |
-| `hours` | ![Handler hours](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage2-hours-th-ru.png) | ![Stream hours](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-stage2-hours-ts-ru.png) |
+| `nested` | ![Handler nested](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage2-nested-th-ru.png) | ![Stream nested](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage2-nested-ts-ru.png) |
+| `schedule` | ![Handler schedule](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage2-schedule-th-ru.png) | ![Stream schedule](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage2-schedule-ts-ru.png) |
+| `hours` | ![Handler hours](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage2-hours-th-ru.png) | ![Stream hours](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-stage2-hours-ts-ru.png) |
 
 
 ## Связи, вложенные таблицы и сводка
@@ -627,8 +627,8 @@ inline/cascade-записей Gantt, всех операций timecard, ито�
 
 | Ячейка | Handler | Stream |
 | --- | --- | --- |
-| Сводка | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-object_summary-native-ru.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-object_summary-stream-ru.png) |
-| Связи | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-object_connections-native-ru.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-object_connections-stream-ru.png) |
+| Сводка | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-object_summary-native-ru.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-object_summary-stream-ru.png) |
+| Связи | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-object_connections-native-ru.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-object_connections-stream-ru.png) |
 
 
 ## Настроенная публикация
@@ -658,7 +658,7 @@ inline/cascade-записей Gantt, всех операций timecard, ито�
 
 | Ячейка | ТХ | ТС |
 | --- | --- | --- |
-| Публикация | ![ТХ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-publish-native-ru.png) | ![ТС](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-table-publish-stream-ru.png) |
+| Публикация | ![ТХ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-publish-native-ru.png) | ![ТС](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-table-publish-stream-ru.png) |
 
 Настроенная публикация ТХ принимает текст, многострочный текст, select, checkbox, превью (`ThumbInputWdg`) и многофайловую загрузку (`UploadWdg`, `SimpleUploadWdg` с `UploadAction`). Неперенесённые сочетания input/action явно блокируют форму. Сохранение идёт через настроенный EditCmd; обычные формы ТХ сохраняют прежний способ записи. Выбор файла — переиспользуемый базовый контролл в обоих клиентах с одним описанием Frame.
 
@@ -695,5 +695,5 @@ Submit у snapshot открывает выбор Review. Выберите review
 
 | Нативный Frame, MD3 dark, одинаковые данные и область 1000x600 | Handler | Stream |
 | --- | --- | --- |
-| Planner | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/vfx-planner-native.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/vfx-planner-stream.png) |
-| Review | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/vfx-review-native.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/vfx-review-stream.png) |
+| Planner | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/vfx-planner-native.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/vfx-planner-stream.png) |
+| Review | ![Handler](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/vfx-review-native.png) | ![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/vfx-review-stream.png) |

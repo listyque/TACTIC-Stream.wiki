@@ -4,7 +4,7 @@
 
 Knowledge Base stores project articles: instructions, technical notes and delivery requirements. Articles have permanent links, attachments and links to project objects. Its panel can sit beside Item View.
 
-![TACTIC Stream: project handbook, linked Survey Drone asset and article outline](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/knowledge-base.png)
+![TACTIC Stream: project handbook, linked Survey Drone asset and article outline](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/knowledge-base.png)
 
 ## Links to project objects
 
@@ -25,7 +25,7 @@ Move articles between sections or change their order. Readers see the new struct
 
 ## Visual and Markdown
 
-![TACTIC Stream article editor: formatting tools and Visual / Markdown modes](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/knowledge-editor.png)
+![TACTIC Stream article editor: formatting tools and Visual / Markdown modes](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/knowledge-editor.png)
 
 **Visual** mode formats text using editor controls. **Markdown** opens the same article’s source. Both support headings, lists, tables, quotes, images, links and code blocks.
 
@@ -44,7 +44,7 @@ Browser checkpoints use storage for the current login and project. After a page 
 
 ## Revision history
 
-![TACTIC Stream Change history: the saved article's earlier revisions](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/knowledge-history.png)
+![TACTIC Stream Change history: the saved article's earlier revisions](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/knowledge-history.png)
 
 **Change history** lists authors, dates and changed fields. Open a revision to read its title, summary and body. Historical viewing does not restore or republish an earlier version.
 

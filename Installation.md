@@ -4,6 +4,8 @@
 | --- | --- |
 | Portable Windows bundle | [English](https://github.com/listyque/TACTIC-Stream/wiki/Windows) / [Russian](https://github.com/listyque/TACTIC-Stream/wiki/Windows-ru) |
 | PostgreSQL / Apache package | [English](https://github.com/listyque/TACTIC-Stream/wiki/Server) / [Russian](https://github.com/listyque/TACTIC-Stream/wiki/Server-ru) |
+| Synology DSM package | [English](https://github.com/listyque/TACTIC-Stream/wiki/DSM) / [Russian](https://github.com/listyque/TACTIC-Stream/wiki/DSM-ru) |
+| Demonstration projects | [English](https://github.com/listyque/TACTIC-Stream/wiki/Demo) / [Russian](https://github.com/listyque/TACTIC-Stream/wiki/Demo-ru) |
 | File projects | [English](https://github.com/listyque/TACTIC-Stream/wiki/File-projects) / [Russian](https://github.com/listyque/TACTIC-Stream/wiki/File-projects-ru) |
 | Native Handler connection and bundle boundaries | [Handler deployment](https://github.com/listyque/TACTIC-Stream/wiki/Handler-connection) |
 | Backup, restoration and upgrade trials | [Recovery procedure](https://github.com/listyque/TACTIC-Stream/wiki/Backup-and-recovery) |

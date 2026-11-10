@@ -14,9 +14,9 @@
 
 Вложенные таблицы используют те же заголовок, меню и редакторы. По умолчанию Auto Fit подгоняет все заданные колонки; вручную скрытые колонки остаются скрытыми. Если минимальная ширина колонок не помещается, доступна горизонтальная прокрутка. Высота таблицы дашборда включает название, поиск, строки и нижнюю панель: соседние блоки выравниваются без лишних боковых отступов страницы.
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-table-th-dark.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-table-th-dark.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-table-stream-dark.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-table-stream-dark.png)
 
 Меню заголовка: сортировка, группировка/снятие группировки, настройка display/input definition, скрытие колонки, порядок и высота строки. Границы колонок изменяют ширину мышью или стрелками с шагом 8/16. Auto Fit подгоняет ширины. Кнопка колонок выбирает сохранённый вид и сохраняет текущий как новый. Это тот же config/widget_config, без отдельного хранилища. Большие выдачи виртуализированы; вычисления ячеек идут пакетами не больше 500 объектов.
 
@@ -42,17 +42,17 @@ Input разрешается через edit/edit_definition и реальную
 
 Превью сохраняет полную высоту карточек. Когда все задачи помещаются, полос прокрутки нет; в узком окне доступна только горизонтальная прокрутка. Нажатие внутри открытого превью закрепляет его; прокрутка самой ленты не закрывает превью.
 
-![TH task preview](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-task-preview-th-dark.png)
+![TH task preview](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-task-preview-th-dark.png)
 
-![Stream task preview](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-task-preview-stream-dark.png)
+![Stream task preview](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-task-preview-stream-dark.png)
 
 ## Columns Editor
 
 Слева каталог сохранённых определений с фильтром Search Type и поиском. Справа Wizard/XML; Wizard меняет title, hidden, width и display widget. Колонка, вызванная из таблицы, выбирается сразу. Splitter работает горизонтально/вертикально по ширине окна. Неизвестные опции, другие элементы и комментарии остаются в XML. Save to server сохраняет исходную запись с проверкой ревизии; Discard возвращает сохранённый XML.
 
-![TH editor](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-columns-editor-th-dark.png)
+![TH editor](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-columns-editor-th-dark.png)
 
-![Stream editor](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-columns-editor-stream-dark.png)
+![Stream editor](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-columns-editor-stream-dark.png)
 
 ## Готовые адаптированные классы
 

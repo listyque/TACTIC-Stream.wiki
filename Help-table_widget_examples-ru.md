@@ -19,7 +19,7 @@
 
 Физическое поле. Базовый renderer поддерживает column; общего inline edit, empty и итогов пока нет.
 
-![ Текст ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-simple.png)
+![ Текст ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-simple.png)
 
 ```xml
 <config>
@@ -37,7 +37,7 @@
 
 Показывает сохранённое значение. Старое преобразование timestamp из get_display и общий inline edit не подключены.
 
-![ Сырое значение ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-raw.png)
+![ Сырое значение ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-raw.png)
 
 ```xml
 <config>
@@ -55,7 +55,7 @@
 
 Нативные форматы чисел, дат и timecode; type, format, fps, timezone, constraint. Checkbox только для чтения; total_summary нет.
 
-![ Форматированное число ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-format.png)
+![ Форматированное число ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-format.png)
 
 ```xml
 <config>
@@ -76,7 +76,7 @@
 
 Текстовая ссылка на HTTP(S), mailto или URL от корня. Опция icon не отображается. Исполняемые/file URL отвергаются.
 
-![ Ссылка ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-link.png)
+![ Ссылка ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-link.png)
 
 ```xml
 <config>
@@ -94,7 +94,7 @@
 
 Вычисляет виртуальную колонку штатным parser. Есть value/boolean/check, alternate/display expression и cache. Нет bottom/group_bottom, link/icon режимов и общей кнопки пересчёта.
 
-![ Выражение ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-expression.png)
+![ Выражение ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-expression.png)
 
 ```xml
 <config>
@@ -114,7 +114,7 @@
 
 Поле formula должно содержать нативное выражение, например @GET(.name). Выводится результат; inline редактора выражения нет.
 
-![ Выражение из поля ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-expression_value.png)
+![ Выражение из поля ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-expression_value.png)
 
 ```xml
 <config>
@@ -132,7 +132,7 @@
 
 Использует существующие Snapshot/File и открывает FilePreview. Есть context/cascade/latest/original, filename/file_type, HTTP. Старые detail/redirect/size/JS опции не подключены.
 
-![ Превью файла ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-thumb.png)
+![ Превью файла ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-thumb.png)
 
 ```xml
 <config>
@@ -153,7 +153,7 @@
 
 Счётчики процессов открывают настроенный инспектор заметок. Есть process/context/use_parent и default/icon. Email не реализован.
 
-![ Заметки ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-discussion.png)
+![ Заметки ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-discussion.png)
 
 ```xml
 <config>
@@ -174,7 +174,7 @@
 
 Использует существующие связанные задачи и правила process/pipeline. Открывает инспектор и редактор задач. Старые CGI child-task filters и полный набор presentation опций не перенесены.
 
-![ Задачи ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-task.png)
+![ Задачи ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-task.png)
 
 ```xml
 <config>
@@ -194,7 +194,7 @@
 
 Читает нативный средний процент связанных задач. Строка теперь использует полосу ТХ: 18px, отступы 10px, 0–100%, текст и доступное значение. task_expr выбирает подмножество. Итоги группы/таблицы пока отсутствуют.
 
-![ Готовность ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-completion.png)
+![ Готовность ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-completion.png)
 
 ```xml
 <config>
@@ -212,7 +212,7 @@
 
 Используемая legacy-ячейка массива убирает крайние | и заменяет внутренние || на запятую с пробелом. Только отображение; исходное значение не изменяется.
 
-![ Массив ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-array.png)
+![ Массив ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-array.png)
 
 ```xml
 <config>
@@ -226,9 +226,9 @@
 
 Пара ТХ/ТС на одинаковых значениях, теме, языке и размере 320×128px:
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-array-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-array-th.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-array-stream.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-array-stream.png)
 
 ## XML
 
@@ -236,7 +236,7 @@
 
 Показывает XML или распаковывает нативный zlib: формат. Некорректный XML сохраняет текст и показывает ошибку; HTML/скрипты не исполняются. Raw SDK/CSV не изменяется. Общий inline edit остаётся отдельным контрактом таблицы.
 
-![ XML ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-xml.png)
+![ XML ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-xml.png)
 
 ```xml
 <config>
@@ -250,9 +250,9 @@
 
 Пара ТХ/ТС на одинаковых значениях, теме, языке и размере 320×128px:
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-xml-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-xml-th.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-xml-stream.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-xml-stream.png)
 
 ## JSON
 
@@ -260,7 +260,7 @@
 
 Исходная сортировка ключей, отступ в два пробела и пустое отображение для false/пустого JSON; максимальная высота — до 600px. Есть чтение/копирование/прокрутка. Общий inline edit остаётся отдельным контрактом.
 
-![ JSON ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-json.png)
+![ JSON ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-json.png)
 
 ```xml
 <config>
@@ -276,9 +276,9 @@
 
 Пара ТХ/ТС на одинаковых значениях, теме, языке и размере 320×128px:
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-json-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-json-th.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-json-stream.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-json-stream.png)
 
 ## Версия снапшота
 
@@ -286,7 +286,7 @@
 
 Пустое значение — Нет версии, -1 — Последняя, 0 — Текущий; положительная версия использует первую букву поля и checkin/version_padding (по умолчанию 3). Только отображение; NULL теперь показывает Нет версии вместо ошибки форматирования.
 
-![ Версия снапшота ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-snapshot_version.png)
+![ Версия снапшота ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-snapshot_version.png)
 
 ```xml
 <config>
@@ -300,14 +300,14 @@
 
 Пара ТХ/ТС на одинаковых значениях, теме, языке и размере 320×128px:
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-snapshot_version-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-snapshot_version-th.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-snapshot_version-stream.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-snapshot_version-stream.png)
 
 ## Эталон Completion в ТХ
 
 Текущий TacticCompletionCell.qml, тёмная тема, 240×52px на ячейку, масштаб 100%, английский, 0/25/75/100%. Сравниваются высота/отступы полосы, ширина заполнения, текст и цвета. Это проверка данного presenter; групповые итоги старого виджета остаются отдельной задачей.
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-completion-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-completion-th.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-completion-stream.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-completion-stream.png)

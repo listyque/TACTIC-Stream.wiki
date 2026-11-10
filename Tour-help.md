@@ -4,7 +4,7 @@
 
 Open Help from the main menu. A tool’s Help button goes straight to its article, with command descriptions, settings and procedures.
 
-![TACTIC Stream Help: topic catalog, article search and the Knowledge Base guide](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/help.png)
+![TACTIC Stream Help: topic catalog, article search and the Knowledge Base guide](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/help.png)
 
 ## Catalog and search
 

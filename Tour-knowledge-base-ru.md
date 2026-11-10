@@ -4,7 +4,7 @@
 
 База знаний хранит статьи проекта: инструкции, технические заметки, требования к сдаче. У статьи есть постоянная ссылка, вложения и связи с объектами. Панель можно держать рядом с Item View.
 
-![TACTIC Stream: справочник проекта, связанный ассет Survey Drone и оглавление статьи](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/knowledge-base.png)
+![TACTIC Stream: справочник проекта, связанный ассет Survey Drone и оглавление статьи](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/knowledge-base.png)
 
 ## Связи с объектами
 
@@ -25,7 +25,7 @@
 
 ## Visual и Markdown
 
-![Редактор статьи TACTIC Stream: форматирование и переключение Visual / Markdown](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/knowledge-editor.png)
+![Редактор статьи TACTIC Stream: форматирование и переключение Visual / Markdown](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/knowledge-editor.png)
 
 В режиме **Visual** текст оформляется кнопками редактора. **Markdown** открывает исходник той же статьи. Поддерживаются заголовки, списки, таблицы, цитаты, изображения, ссылки и блоки кода.
 
@@ -44,7 +44,7 @@
 
 ## История редакций
 
-![Change history в TACTIC Stream: предыдущие редакции сохранённой статьи](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/knowledge-history.png)
+![Change history в TACTIC Stream: предыдущие редакции сохранённой статьи](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/knowledge-history.png)
 
 **Change history** показывает авторов, даты и изменённые поля. Выбранная редакция открывается для чтения: заголовок, описание и текст. Просмотр истории не восстанавливает и не публикует старую версию.
 

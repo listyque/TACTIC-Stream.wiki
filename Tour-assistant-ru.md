@@ -6,7 +6,7 @@
 
 Окно называется **External agent**. Для работы нужны административная учётная запись, профиль AI-провайдера и подключённый исполнитель. Исполнитель запускает запросы к модели и инструменты на выбранной машине.
 
-![Отчёт помощника по Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/assistant.png)
+![Отчёт помощника по Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/assistant.png)
 
 *Запрос по Survey Drone в демонстрационном проекте Orbit Studio. Данные проекта при выполнении не менялись.*
 
@@ -24,7 +24,7 @@
 
 В отчёте отдельно отмечены завершённая задача и отсутствие публикации модели. Замечания ревьюера тоже не приняты за согласование последней версии.
 
-![Журнал операций — нативные инструменты чтения, использованные для ответа](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/assistant-tools.png)
+![Журнал операций — нативные инструменты чтения, использованные для ответа](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/assistant-tools.png)
 
 ## Доступные инструменты
 
@@ -72,7 +72,7 @@ flowchart LR
 
 ## Модели и исполнители
 
-![Настройки AI-провайдеров в браузерном интерфейсе Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/assistant-providers.png)
+![Настройки AI-провайдеров в браузерном интерфейсе Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/assistant-providers.png)
 
 | Семейство | Подключение |
 | --- | --- |

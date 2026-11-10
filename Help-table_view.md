@@ -12,9 +12,9 @@ The shared catalogue now contains **71 adapted classes / 172 named aliases** acr
 
 The square header, 58px rows, 50px previews, 107 × 50px task cards, process note chips, relative dates and selection follow Handler. Quiet row dividers, subtle alternating surfaces and compact status badges keep the table readable in both themes. A normal click focuses the row; explicit checkboxes or Shift select records for bulk actions. Double-click a row to inspect it; double-click an editable cell to use its native input. Description uses a text panel. Enter or leaving the field commits the full text; Escape cancels.
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-table-th-dark.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-table-th-dark.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-table-stream-dark.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-table-stream-dark.png)
 
 Header menu: sorting, grouping/ungrouping, display/input definition, hide, order and row height. Drag column boundaries or use arrows in 8/16px steps. Auto Fit fits widths. The columns button selects saved views or saves a new one. All use config/widget_config, without another store. Long results are virtualized; server cells are read in batches of at most 500 objects.
 
@@ -42,17 +42,17 @@ An unset status displays Select status as a hint; choose a task status from the 
 
 The preview retains the full card height. When all tasks fit, no scrollbars appear; narrow windows use horizontal scrolling only. Press inside an open preview to pin it; scrolling its own card strip keeps it open.
 
-![TH task preview](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-task-preview-th-dark.png)
+![TH task preview](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-task-preview-th-dark.png)
 
-![Stream task preview](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-task-preview-stream-dark.png)
+![Stream task preview](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-task-preview-stream-dark.png)
 
 ## Columns Editor
 
 Saved definitions, Search Type filter and search are on the left. Wizard/XML are on the right. Wizard changes title, hidden, width and display widget; the requested table column is selected immediately. Splitters adapt to width. Unknown options, other elements and comments remain in XML. Save to server updates the original record with revision validation; Discard restores stored XML.
 
-![TH editor](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-columns-editor-th-dark.png)
+![TH editor](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-columns-editor-th-dark.png)
 
-![Stream editor](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/handler-columns-editor-stream-dark.png)
+![Stream editor](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/handler-columns-editor-stream-dark.png)
 
 ## Adapted working classes
 

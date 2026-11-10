@@ -49,4 +49,4 @@ write result blocks resubmission until you close, refresh and check the records.
 
 Examples use test data and show the panel content. The surrounding window or dock keeps its normal behavior.
 
-![Batch creation panel](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-objects-editor-tools-batch-en.png)
+![Batch creation panel](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-objects-editor-tools-batch-en.png)

@@ -4,7 +4,7 @@
 
 Справка открывается из главного меню. Кнопка справки в рабочем инструменте сразу показывает статью о нём: назначение команд, настройки и порядок действий.
 
-![Справка TACTIC Stream: каталог тем, поиск по статьям и руководство по базе знаний](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/help.png)
+![Справка TACTIC Stream: каталог тем, поиск по статьям и руководство по базе знаний](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/help.png)
 
 ## Каталог и поиск
 

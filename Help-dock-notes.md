@@ -158,9 +158,9 @@ Stream's existing inline editor remains in **Task actions → Edit task**.
 
 Examples use test data and show the panel content. The surrounding window or dock keeps its normal behavior.
 
-![Inspector quick fields](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-objects-inspector-quick-en.png)
+![Inspector quick fields](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-objects-inspector-quick-en.png)
 
-![Note text and attachments](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-objects-note-files-en.png)
+![Note text and attachments](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-objects-note-files-en.png)
 
 Task Manager's shared table/field editors, virtual creation and opt-in bulk workflow are described in [Tasks and planning](https://github.com/listyque/TACTIC-Stream/wiki/Help-tasks). Existing configuration and permission owners remain unchanged.
 

@@ -7,6 +7,8 @@
 - [Assistant](https://github.com/listyque/TACTIC-Stream/wiki/Tour-assistant)
 - [Dashboards](https://github.com/listyque/TACTIC-Stream/wiki/Tour-dashboards)
 - [Knowledge Base](https://github.com/listyque/TACTIC-Stream/wiki/Tour-knowledge-base)
+- [Synology DSM](https://github.com/listyque/TACTIC-Stream/wiki/DSM)
+- [Demo projects](https://github.com/listyque/TACTIC-Stream/wiki/Demo)
 
 **Русский**
 
@@ -17,6 +19,8 @@
 - [Помощник](https://github.com/listyque/TACTIC-Stream/wiki/Tour-assistant-ru)
 - [Дашборды](https://github.com/listyque/TACTIC-Stream/wiki/Tour-dashboards-ru)
 - [База знаний](https://github.com/listyque/TACTIC-Stream/wiki/Tour-knowledge-base-ru)
+- [Synology DSM](https://github.com/listyque/TACTIC-Stream/wiki/DSM-ru)
+- [Демо-проекты](https://github.com/listyque/TACTIC-Stream/wiki/Demo-ru)
 
 **Development / Разработка**
 

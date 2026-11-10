@@ -10,7 +10,7 @@
 | --- | --- |
 | [**Встроенный чат-бот →**](https://github.com/listyque/TACTIC-Stream/wiki/Tour-assistant-ru) — Запросы к данным проекта, подготовка изменений и журнал операций. | [**Кастомные дашборды →**](https://github.com/listyque/TACTIC-Stream/wiki/Tour-dashboards-ru) — Метрики, диаграммы, Item View и инструменты выбранного объекта на одной странице. |
 
-![TACTIC Stream — Item View с шестью производственными ассетами Orbit Studio](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/item-view.png)
+![TACTIC Stream — Item View с шестью производственными ассетами Orbit Studio](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/item-view.png)
 
 *Скриншоты текущего приложения. Orbit Studio, участники и материалы — демонстрационные.*
 
@@ -50,7 +50,7 @@ flowchart LR
 
 В **Item Layouts** настраиваются карточки и строки: текст, изображения, поля и действия. Редактор связывает элементы с данными объекта и показывает результат на записях проекта. Сохранённый layout можно назначить представлению.
 
-![Item Layouts — структура, предпросмотр объектов и свойства элементов](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/item-layouts.png)
+![Item Layouts — структура, предпросмотр объектов и свойства элементов](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/item-layouts.png)
 
 **У Page layouts, Item layouts и Columns Editor разные задачи:** страница собирает рабочее место, item layout оформляет отдельный объект, табличное представление задаёт поля и виджеты. Sidebar связывает эти определения с навигацией проекта. [Справка по Item Layouts](https://github.com/listyque/TACTIC-Stream/wiki/Help-item_layouts-ru)
 
@@ -58,7 +58,7 @@ flowchart LR
 
 **Доки** — панели, из которых собирается рабочее окно. Их можно ставить рядом, объединять во вкладки и скрывать. Для ревью удобно оставить крупное превью с заметками, для планирования — список объектов и задачи.
 
-![Компоновка для ревью — визуальные объекты и следующая за выделением панель](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/docks-review.png)
+![Компоновка для ревью — визуальные объекты и следующая за выделением панель](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/docks-review.png)
 
 ### Размещение панелей
 
@@ -66,7 +66,7 @@ flowchart LR
 
 Stream размещает плавающие панели внутри браузерного рабочего пространства; отдельные нативные окна доков здесь не поддерживаются. На узком экране используется компактная активная панель без перезаписи desktop-компоновки.
 
-![Компоновка для планирования — объекты и задачи в одном рабочем пространстве](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/docks-planning.png)
+![Компоновка для планирования — объекты и задачи в одном рабочем пространстве](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/docks-planning.png)
 
 | Рабочее место | Возможная композиция |
 | --- | --- |
@@ -87,7 +87,7 @@ Stream размещает плавающие панели внутри брау�
 
 В Sidebar Editor пункту навигации назначаются Search Type, начальный поиск, представление, пресет доков и полка скриптов. Например, Asset review открывает карточки с панелями ревью, а Asset planning — поиск и задачи. Видимость пункта задаётся для групп.
 
-![Sidebar Editor — пункт ревью ассетов и его настройки рабочего пространства](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/sidebar.png)
+![Sidebar Editor — пункт ревью ассетов и его настройки рабочего пространства](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/sidebar.png)
 
 | Область редактора | Что собирается |
 | --- | --- |
@@ -105,7 +105,7 @@ Sidebar Handler `tactic_handler` и TACTIC `project_view` — независим
 
 **Details / SObject Report** собирает сведения об объекте: описание, участников, задачи, замечания, файлы и историю. В заголовке находятся превью и сводные показатели, ниже — разделы с переходами к записям.
 
-![SObject Report — сведения о Survey Drone и его участниках](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/object-overview.png)
+![SObject Report — сведения о Survey Drone и его участниках](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/object-overview.png)
 
 | Раздел | Содержимое |
 | --- | --- |
@@ -121,7 +121,7 @@ Sidebar Handler `tactic_handler` и TACTIC `project_view` — независим
 
 Workflow исполняет правила pipeline на сервере: меняет задачи, учитывает зависимости, вызывает скрипты и уведомления. Граф может содержать параллельные ветки и согласования. Производственный pipeline объекта и pipeline статусов задачи настраиваются отдельно.
 
-![Workflow — Concept, Model, Look development, Rig, Review и Publish](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/workflow.png)
+![Workflow — Concept, Model, Look development, Rig, Review и Publish](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/workflow.png)
 
 *Pipeline с параллельными lookdev и rig, согласованием и автоматическим действием.*
 
@@ -136,7 +136,7 @@ Workflow исполняет правила pipeline на сервере: мен�
 
 В **Administration → Workflow** выбирается pipeline, редактируются граф и параметры узлов. Настройки зависят от типа процесса; XML и расширенная конфигурация доступны в технических представлениях. Триггеры, уведомления, зависимости и naming настраиваются отдельно. Сохранение графа не запускает действия.
 
-![Инспектор Workflow — выбранный процесс и настройки его типа](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/workflow-process.png)
+![Инспектор Workflow — выбранный процесс и настройки его типа](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/workflow-process.png)
 
 ## Планирование
 
@@ -146,13 +146,13 @@ Workflow исполняет правила pipeline на сервере: мен�
 
 Изменения остаются черновиком до сохранения. Массовое редактирование применяется к выбранным задачам; инспектор сохраняет доступ к объекту и обсуждению. Доступные поля и операции определяются серверными правами.
 
-![Task Manager — задачи проекта, исполнители, прогресс и даты](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/tasks.png)
+![Task Manager — задачи проекта, исполнители, прогресс и даты](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/tasks.png)
 
 ### Gantt, календарь и учёт времени
 
 В Gantt задачи размещены на временной шкале. Полосы можно двигать и растягивать, менять прогресс, масштаб и группировку. Показаны зависимости, пересечения назначений и предупреждения расписания; задачи без дат доступны отдельно.
 
-![Gantt — пересекающиеся назначения, прогресс и предупреждения расписания](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/gantt.png)
+![Gantt — пересекающиеся назначения, прогресс и предупреждения расписания](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/gantt.png)
 
 *Gantt показывает зависимости, но не переносит связанные задачи автоматически.*
 
@@ -162,7 +162,7 @@ Workflow исполняет правила pipeline на сервере: мен�
 
 **Messages** поддерживает личные и групповые разговоры, в том числе между участниками разных проектов. Есть Избранное, ответы, упоминания, реакции, закрепления, пересылка, поиск и управление участниками. Файлы добавляются через выбор, перетаскивание или буфер обмена; незаконченные сообщения сохраняются в черновиках.
 
-![Messages — обсуждение производственного ревью четырьмя участниками проекта](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/messages.png)
+![Messages — обсуждение производственного ревью четырьмя участниками проекта](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/messages.png)
 
 **Notes** привязаны к объекту, процессу или задаче. В них хранятся замечания и решения ревью. **Knowledge Base** предназначена для статей и инструкций с вложениями и историей редакций. Уведомления и журнал активности ведут к изменившимся записям.
 
@@ -172,7 +172,7 @@ Workflow исполняет правила pipeline на сервере: мен�
 
 **Activity Feed** показывает события проекта: заметки, публикации, задачи, изменения полей и учёт времени. Указаны автор, время и детали события, есть переход к объекту или задаче. Activity в обзоре объекта показывает его собственную историю и доступные события связанных записей.
 
-![Activity Feed — проектные события из серверной истории и их авторы](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/activity-feed.png)
+![Activity Feed — проектные события из серверной истории и их авторы](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/activity-feed.png)
 
 Фильтруйте людей и категории, исключайте собственные действия, ищите по загруженным событиям или выбирайте день в календаре. Прокрутка подгружает прошлые события; счётчики календаря охватывают доступную историю за пределами текущего списка. Даты показываются в локальном часовом поясе, относительное время учитывает синхронизацию с сервером.
 
@@ -187,7 +187,7 @@ Workflow исполняет правила pipeline на сервере: мен�
 3. Сервер проверит права и нейминг, сохранит файлы и зарегистрирует snapshot.
 4. В Snapshot Browser изучите версии, превью и состав файлов или скачайте нужную публикацию.
 
-![Snapshot Browser — публикации Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/snapshot-browser.png)
+![Snapshot Browser — публикации Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/snapshot-browser.png)
 
 Браузер обеспечивает загрузку и скачивание. Для локальных путей, mappings репозитория и операций со сценами DCC используется Handler. Сервер остаётся владельцем метаданных публикации, нейминга и прав.
 
@@ -197,7 +197,7 @@ Snapshot связывает версию с объектом, процессом
 
 **Naming Editor** задаёт условия выбора правила, контексты, шаблоны имён и каталогов, sandbox-пути и алиасы репозиториев. В шаблоне используются данные объекта, snapshot и файла; доступны условия TSQL и доверенные сохранённые скрипты. Результат правила проверяется в предпросмотре.
 
-![Naming — контексты, шаблоны путей и предпросмотр нативного движка](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/naming.png)
+![Naming — контексты, шаблоны путей и предпросмотр нативного движка](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/naming.png)
 
 Например, имя может собираться из названия объекта, версии и расширения: `{sobject.name}_v{version}.{ext}`. При публикации путь заново разрешает нативный naming engine. Предпросмотр не резервирует имя: финальный check-in проверяет версию и коллизии. Скриптовые правила выполняют доверенный код проекта.
 
@@ -238,7 +238,7 @@ export function describe(model, width, height, language) {
 
 Общая библиотека включает поля, кнопки, селекторы, виртуализированные списки, таблицы, графы, редакторы и структуру окон. Контракт охватывает не только геометрию, но и темы, перевод, фокус и ввод. **Component showcase** показывает этот набор компонентов внутри приложения.
 
-![Component showcase — компоненты общего языка интерфейсов](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/frame-showcase.png)
+![Component showcase — компоненты общего языка интерфейсов](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/frame-showcase.png)
 
 XML-представления и документы визуальных редакторов задают конфигурацию проекта. Модули Frame определяют компоненты интерфейса. Stream и Handler поставляются отдельно, каждый со своей копией общих описаний. [Контракты Frame](https://github.com/listyque/TACTIC-Stream/wiki/Frame)
 
@@ -246,7 +246,7 @@ XML-представления и документы визуальных ред
 
 В **Script Editor** можно написать и выполнить скрипт целиком или по выделению, посмотреть результат и ошибки и сохранить его в библиотеку проекта. Есть вкладки, черновики, undo, подсветка, автодополнение, поиск и замена, навигация по структуре. Библиотека организована в папки.
 
-![Script Editor — сохранённый скрипт проекта для запроса производственных записей](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/script-editor.png)
+![Script Editor — сохранённый скрипт проекта для запроса производственных записей](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/script-editor.png)
 
 | Среда | Где выполняется и что доступно |
 | --- | --- |
@@ -264,7 +264,7 @@ XML-представления и документы визуальных ред
 
 **Administration** задаёт модель проекта: Search Types, поля, связи, представления и действия. Asset и Shot — примеры типов; студия может создавать свои. Граф схемы показывает связи между ними.
 
-![Схема Orbit Studio — сущности проекта и их связи](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/schema.png)
+![Схема Orbit Studio — сущности проекта и их связи](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/schema.png)
 
 | Раздел | Что настраивается |
 | --- | --- |
@@ -282,7 +282,7 @@ XML-представления и документы визуальных ред
 | **Groups** | Участники групп и общие настройки доступа. |
 | **Access rules** | Наследуемые и явные allow/deny, проверка эффективных прав пользователя. |
 
-![Access rules — права группы и явные разрешения и запреты](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/access-rules.png)
+![Access rules — права группы и явные разрешения и запреты](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/access-rules.png)
 
 Редакторы хранят черновики до Save или Discard. Сохранение проверяет ревизию и серверные права. [Справка по Administration](https://github.com/listyque/TACTIC-Stream/wiki/Help-administration-ru)
 
@@ -290,7 +290,7 @@ XML-представления и документы визуальных ред
 
 Серверная учётная запись общая для проектов. К ней относятся профиль, контакты, настройки и членство в группах. Эта же запись указана автором задач, сообщений, публикаций и событий.
 
-![Users — каталог, профиль, аккаунт и группы пользователя](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/users.png)
+![Users — каталог, профиль, аккаунт и группы пользователя](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/users.png)
 
 ### Учётные записи
 
@@ -300,7 +300,7 @@ XML-представления и документы визуальных ред
 
 Groups управляет участниками и описаниями групп. Access rules задаёт политику: уровень доступа, область проектов, поддерживаемые правила объектов/процессов/статусов/действий, наследование и явные allow/deny. Видимость sidebar — отдельная часть интерфейсной политики: скрыть ссылку не означает запретить доступ к её данным.
 
-![Groups — участники и серверная конфигурация группы](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/groups.png)
+![Groups — участники и серверная конфигурация группы](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/groups.png)
 
 Итоговый доступ складывается из всех групп пользователя, наследования и явных правил. После настройки его можно проверить для конкретного аккаунта. Матрица одной группы показывает только её часть политики.
 
@@ -310,7 +310,7 @@ Groups управляет участниками и описаниями гру�
 
 В **Configuration** находятся подключение, хранилища и настройки клиента. Каждая страница сохраняет свой черновик: Apply применяет текущую страницу, Save — ожидающие изменения. При уходе с несохранёнными настройками появляется предупреждение. Оформление можно предварительно посмотреть и отменить.
 
-![Configuration — оформление, тема и настройки рабочего пространства](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/configuration.png)
+![Configuration — оформление, тема и настройки рабочего пространства](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/configuration.png)
 
 | Область | Назначение |
 | --- | --- |
@@ -331,7 +331,7 @@ Groups управляет участниками и описаниями гру�
 
 **External agent** читает задачи, заметки и публикации выбранных объектов. Контекст разговора включает проект, страницу, Search Type и выделение. Запись требует отдельного разрешения.
 
-![Помощник — отчёт по задачам, заметкам и версиям Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/assistant.png)
+![Помощник — отчёт по задачам, заметкам и версиям Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/assistant.png)
 
 В показанном запросе помощник обнаружил завершённую задачу моделинга без публикации модели. Подробности работы с диалогами, провайдерами, вложениями, изменениями и скриптами приведены в отдельной презентации.
 
@@ -341,7 +341,7 @@ Groups управляет участниками и описаниями гру�
 
 В дашборде размещаются метрики, отчёты, диаграммы, Item View, формы и действия. Детали могут следовать за выбранным объектом. Страница сохраняется в проекте и открывается из sidebar; доступ к данным определяется правами пользователя.
 
-![Обзор производства — метрики задач, распределение статусов, загрузка и Item View](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/dashboard-overview.png)
+![Обзор производства — метрики задач, распределение статусов, загрузка и Item View](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/dashboard-overview.png)
 
 **[Подробная презентация дашбордов и визуального редактора →](https://github.com/listyque/TACTIC-Stream/wiki/Tour-dashboards-ru)**
 

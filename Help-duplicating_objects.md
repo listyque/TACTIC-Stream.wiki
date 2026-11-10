@@ -34,4 +34,4 @@ and check whether the duplicate already exists before starting another wizard.
 
 Examples use test data and show the panel content. The surrounding window or dock keeps its normal behavior.
 
-![Snapshots step](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-objects-duplicate-2-en.png)
+![Snapshots step](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-objects-duplicate-2-en.png)

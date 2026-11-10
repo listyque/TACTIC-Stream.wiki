@@ -74,6 +74,6 @@ QML Handler и Chromium при одинаковых размерах с fixture 
 
 На снимках показано содержимое панелей на тестовых данных. Окно или док сохраняет своё обычное поведение.
 
-![Панель просмотра снапшотов](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-objects-toolbar-both-ru.png)
+![Панель просмотра снапшотов](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-objects-toolbar-both-ru.png)
 
-![Сводка снапшота](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/frame-objects-summary-normal-ru.png)
+![Сводка снапшота](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/frame-objects-summary-normal-ru.png)

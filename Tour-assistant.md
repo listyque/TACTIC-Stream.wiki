@@ -6,7 +6,7 @@ The assistant reads project records, answers questions and prepares changes. **T
 
 The window is called **External agent**. It requires an administrator account, an AI provider profile and a connected executor. The executor runs model requests and tools on the selected machine.
 
-![Assistant report on Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/assistant.png)
+![Assistant report on Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/assistant.png)
 
 *Survey Drone in the Orbit Studio demonstration project. This request made no changes to project data.*
 
@@ -24,7 +24,7 @@ The request was to **read Survey Drone’s tasks, assignees, planned dates, note
 
 The report distinguishes the completed task from the missing model publication. It also avoids treating the reviewer’s notes as approval of the latest version.
 
-![Operation details — the native read tools used for the answer](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/assistant-tools.png)
+![Operation details — the native read tools used for the answer](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/assistant-tools.png)
 
 ## Available tools
 
@@ -72,7 +72,7 @@ A script starts inactive. Review its source, run a trial in verified isolation a
 
 ## Models and executors
 
-![AI provider configuration in the Stream browser interface](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/product-tour/assistant-providers.png)
+![AI provider configuration in the Stream browser interface](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/product-tour/assistant-providers.png)
 
 | Provider family | Connection |
 | --- | --- |

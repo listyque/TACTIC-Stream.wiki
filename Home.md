@@ -1,4 +1,4 @@
-# ![TACTIC Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/readme/wordmark.svg)
+# ![TACTIC Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/docs/assets/readme/wordmark.svg)
 
 [English](https://github.com/listyque/TACTIC-Stream/wiki/Home) · [Русский](https://github.com/listyque/TACTIC-Stream/wiki/Home-ru)
 
@@ -8,7 +8,7 @@ Stream is the server and browser workspace for production data, workflow and ver
 
 ## Start here
 
-1. [Run locally on Windows](https://github.com/listyque/TACTIC-Stream/wiki/Windows) · [Install the PostgreSQL / Apache server](https://github.com/listyque/TACTIC-Stream/wiki/Server).
+1. [Run locally on Windows](https://github.com/listyque/TACTIC-Stream/wiki/Windows) · [PostgreSQL / Apache server](https://github.com/listyque/TACTIC-Stream/wiki/Server) · [Synology DSM](https://github.com/listyque/TACTIC-Stream/wiki/DSM).
 2. [Create a project](https://github.com/listyque/TACTIC-Stream/wiki/Help-project_creation) · [First steps in the workspace](https://github.com/listyque/TACTIC-Stream/wiki/Help-getting_started).
 3. [Explore Stream in screenshots](https://github.com/listyque/TACTIC-Stream/wiki/Tour-product-tour).
 
@@ -45,6 +45,7 @@ Stream is the server and browser workspace for production data, workflow and ver
 
 ## Examples for your project
 
+- [Demo projects](https://github.com/listyque/TACTIC-Stream/wiki/Demo) — assets, tasks, publications, people and plugins to explore in both applications.
 - [Studio Review](https://github.com/listyque/TACTIC-Stream/wiki/Studio-Review) — a record type, sample data, UI and an approval action.
 - [Workspace Pulse](https://github.com/listyque/TACTIC-Stream/wiki/Workspace-Pulse) — dashboards for tasks, deadlines and team workload.
 

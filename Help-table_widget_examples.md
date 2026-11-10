@@ -19,7 +19,7 @@ Use the exact class path: old pyasm.widget.TaskCompletionWdg and SimpleTableElem
 
 A physical field. The basic renderer supports column; generic inline editing, empty and totals are still missing.
 
-![ Text ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-simple.png)
+![ Text ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-simple.png)
 
 ```xml
 <config>
@@ -37,7 +37,7 @@ A physical field. The basic renderer supports column; generic inline editing, em
 
 Displays the stored value. It does not apply the old get_display timestamp conversion or generic inline editing.
 
-![ Raw value ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-raw.png)
+![ Raw value ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-raw.png)
 
 ```xml
 <config>
@@ -55,7 +55,7 @@ Displays the stored value. It does not apply the old get_display timestamp conve
 
 Native number/date/timecode formats; type, format, fps, timezone, constraint. Checkbox is read-only; no total_summary.
 
-![ Formatted number ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-format.png)
+![ Formatted number ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-format.png)
 
 ```xml
 <config>
@@ -76,7 +76,7 @@ Native number/date/timecode formats; type, format, fps, timezone, constraint. Ch
 
 Text link to HTTP(S), mailto or a root-relative URL. The icon option is not rendered. Executable/file URLs are rejected.
 
-![ Link ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-link.png)
+![ Link ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-link.png)
 
 ```xml
 <config>
@@ -94,7 +94,7 @@ Text link to HTTP(S), mailto or a root-relative URL. The icon option is not rend
 
 Computes a virtual field with the native parser. Also supports value/boolean/check, alternate/display expressions and cache. No bottom/group_bottom, link/icon modes or general recalculate button.
 
-![ Expression ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-expression.png)
+![ Expression ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-expression.png)
 
 ```xml
 <config>
@@ -114,7 +114,7 @@ Computes a virtual field with the native parser. Also supports value/boolean/che
 
 The formula field must contain a native expression, e.g. @GET(.name). Its result is displayed; this is not an inline expression editor.
 
-![ Expression stored in a field ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-expression_value.png)
+![ Expression stored in a field ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-expression_value.png)
 
 ```xml
 <config>
@@ -132,7 +132,7 @@ The formula field must contain a native expression, e.g. @GET(.name). Its result
 
 Uses existing Snapshot/File records and opens FilePreview. Supports context/cascade/latest/original, filename/file_type, HTTP. No legacy detail/redirect/size/JS options.
 
-![ File preview ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-thumb.png)
+![ File preview ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-thumb.png)
 
 ```xml
 <config>
@@ -153,7 +153,7 @@ Uses existing Snapshot/File records and opens FilePreview. Supports context/casc
 
 Process counters open the configured notes inspector. process/context/use_parent and default/icon modes are supported. Email is not implemented.
 
-![ Notes ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-discussion.png)
+![ Notes ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-discussion.png)
 
 ```xml
 <config>
@@ -174,7 +174,7 @@ Process counters open the configured notes inspector. process/context/use_parent
 
 Uses existing related tasks and their process/pipeline rules. Opens inspection and the task editor. Legacy CGI child-task filters and the full old presentation options are not migrated.
 
-![ Tasks ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-task.png)
+![ Tasks ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-task.png)
 
 ```xml
 <config>
@@ -194,7 +194,7 @@ Uses existing related tasks and their process/pipeline rules. Opens inspection a
 
 Reads the native completion average for related tasks. The current row now uses the TH progress bar: 18px, 10px margins, 0–100%, text and accessible values. task_expr can select a subset. Group/footer totals remain missing.
 
-![ Completion ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-completion.png)
+![ Completion ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-completion.png)
 
 ```xml
 <config>
@@ -212,7 +212,7 @@ Reads the native completion average for related tasks. The current row now uses 
 
 The used legacy array cell strips edge pipes and replaces internal || with comma-space. It is read-only and does not change the stored value.
 
-![ Array ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-array.png)
+![ Array ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-array.png)
 
 ```xml
 <config>
@@ -226,9 +226,9 @@ The used legacy array cell strips edge pipes and replaces internal || with comma
 
 TH/Stream pair with the same values, theme, language and 320×128px size:
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-array-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-array-th.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-array-stream.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-array-stream.png)
 
 ## XML
 
@@ -236,7 +236,7 @@ TH/Stream pair with the same values, theme, language and 320×128px size:
 
 Shows raw XML or decompresses the native zlib: form. Invalid XML keeps its text and shows a diagnostic; no HTML/script execution. Raw SDK/CSV values stay unchanged. General inline editing remains a separate table contract.
 
-![ XML ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-xml.png)
+![ XML ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-xml.png)
 
 ```xml
 <config>
@@ -250,9 +250,9 @@ Shows raw XML or decompresses the native zlib: form. Invalid XML keeps its text 
 
 TH/Stream pair with the same values, theme, language and 320×128px size:
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-xml-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-xml-th.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-xml-stream.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-xml-stream.png)
 
 ## JSON
 
@@ -260,7 +260,7 @@ TH/Stream pair with the same values, theme, language and 320×128px size:
 
 Original sorted keys, two-space indentation and an empty display for false/empty JSON; maximum height is a pixel value up to 600. Read/copy/scroll support is implemented. General inline editing remains separate.
 
-![ JSON ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-json.png)
+![ JSON ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-json.png)
 
 ```xml
 <config>
@@ -276,9 +276,9 @@ Original sorted keys, two-space indentation and an empty display for false/empty
 
 TH/Stream pair with the same values, theme, language and 320×128px size:
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-json-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-json-th.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-json-stream.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-json-stream.png)
 
 ## Snapshot version
 
@@ -286,7 +286,7 @@ TH/Stream pair with the same values, theme, language and 320×128px size:
 
 Empty means No version, -1 Latest, 0 Current; positive versions use the field initial and checkin/version_padding (default 3). Only display; NULL now shows No version instead of raising a formatting error.
 
-![ Snapshot version ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-snapshot_version.png)
+![ Snapshot version ](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-snapshot_version.png)
 
 ```xml
 <config>
@@ -300,14 +300,14 @@ Empty means No version, -1 Latest, 0 Current; positive versions use the field in
 
 TH/Stream pair with the same values, theme, language and 320×128px size:
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-snapshot_version-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-snapshot_version-th.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-snapshot_version-stream.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-snapshot_version-stream.png)
 
 ## Completion reference in TH
 
 Current TacticCompletionCell.qml, dark theme, 240×52px per cell, 100% scale, English, 0/25/75/100%. Track height/margins, fill width, text and colors are compared. This verifies this presenter; old grouped totals remain a separate task.
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-completion-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-completion-th.png)
 
-![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/frontend/public/help/media/table-widget-completion-stream.png)
+![Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/e4ff6154fe6ff2a29d0a3cc06ecb6151b509279f/tactic_stream/frontend/public/help/media/table-widget-completion-stream.png)
