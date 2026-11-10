@@ -1,4 +1,4 @@
-# ![TACTIC Stream](D:/grav/Tactic Stream/agent-work/github-release-2026-11-10/source/TS/tactic_stream/docs/assets/readme/wordmark.svg)
+# ![TACTIC Stream](https://raw.githubusercontent.com/listyque/TACTIC-Stream/014d645e0e5fd2983cb51d86e038ad761094509c/tactic_stream/docs/assets/readme/wordmark.svg)
 
 [English](https://github.com/listyque/TACTIC-Stream/wiki/Home) · [Русский](https://github.com/listyque/TACTIC-Stream/wiki/Home-ru)
 
